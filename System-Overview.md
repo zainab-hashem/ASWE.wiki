@@ -35,7 +35,7 @@ Wasel Palestine provides:
 
 ## System Architecture
 
-![System Architecture](https://github.com/user-attachments/assets/4e580aeb-9e64-453f-9bf5-568863dc1a6a)
+![System Architecture](![System Architecture](https://github.com/user-attachments/assets/db085641-38db-458c-a7b9-b303d0d3e8d3))
 
 ---
 
